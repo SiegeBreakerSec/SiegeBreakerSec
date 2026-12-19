@@ -1,6 +1,6 @@
 - 👋 Hi, I’m @SiegeBreakerSec AKA Solomon
 - 👀 I’m interested in creating greatness together!
-- 🌱 I’m currently learning Penetration Testing, Cybersecurity Analysis, & Automation
+- 🌱 I’m currently learning Penetration Testing, Cybersecurity Analysis, & AI Automation
 - 💞️ I’m looking to collaborate on creating automated solutions to common problems
 - 📫 How to reach me - If you know, you know.
 
